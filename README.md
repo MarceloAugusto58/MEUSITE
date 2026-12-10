@@ -8,7 +8,7 @@ Site pessoal de portfólio de **Marcelo Augusto**, desenvolvedor web especializa
 
 ## Sobre o projeto
 
-Site desenvolvido do zero, sem templates, com foco em performance e conversão. Apresenta os projetos realizados, serviços oferecidos, depoimentos de clientes reais e formulário de contato integrado ao WhatsApp.
+Site desenvolvido do zero, sem templates, com foco em performance e conversão. Apresenta os projetos realizados, serviços oferecidos, depoimentos de clientes reais e botões que levam para o agendamento da LP.
 
 ## Seções
 
@@ -17,7 +17,7 @@ Site desenvolvido do zero, sem templates, com foco em performance e conversão. 
 - **Serviços** — abordagem e diferenciais
 - **Depoimentos** — clientes reais
 - **FAQ** — dúvidas frequentes
-- **Contato** — formulário com envio direto via WhatsApp
+- **Contato** — leva para a aplicação e agenda da LP (lp.marceloaugustosites.com.br), com WhatsApp como alternativa
 
 ## Tecnologias
 

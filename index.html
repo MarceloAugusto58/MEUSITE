@@ -247,8 +247,14 @@ section:not(#hero)::before{content:'';position:absolute;top:0;left:0;right:0;hei
 .ft{resize:none;height:110px;margin-bottom:10px;}
 .btn-send{width:100%;padding:17px;background:linear-gradient(90deg,rgba(0,180,210,.35) 0%,rgba(110,45,210,.35) 100%);border:1px solid rgba(0,212,232,.25);border-radius:10px;color:var(--white);font-family:'Outfit',sans-serif;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:background .2s;}
 .btn-send:hover{background:linear-gradient(90deg,rgba(0,180,210,.55) 0%,rgba(110,45,210,.55) 100%);}
-.wa-btn{display:inline-flex;align-items:center;gap:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:var(--white);padding:15px 28px;font-family:'Outfit',sans-serif;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;cursor:pointer;text-decoration:none;margin-top:20px;transition:background .2s,border-color .2s;}
-.wa-btn:hover{background:rgba(37,211,102,.1);border-color:rgba(37,211,102,.4);}
+.book-tag{font-family:'Outfit',sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--cyan,#00d4e8);margin-bottom:22px;}
+.book-steps{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:16px;}
+.book-steps li{display:flex;gap:14px;align-items:flex-start;font-family:'Outfit',sans-serif;font-size:15px;line-height:1.5;color:rgba(255,255,255,.8);}
+.book-steps span{flex:none;width:28px;height:28px;border-radius:50%;border:1px solid rgba(0,212,232,.35);display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--white);}
+.book-btn{display:block;text-align:center;text-decoration:none;}
+.wa-alt{margin:18px 0 0;text-align:center;font-family:'Outfit',sans-serif;font-size:13px;color:rgba(255,255,255,.55);}
+.wa-link{display:inline-flex;align-items:center;gap:6px;margin-left:4px;color:var(--white);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.3);transition:color .2s,text-decoration-color .2s;}
+.wa-link:hover{color:#25d366;text-decoration-color:#25d366;}
 
 /* ── FOOTER ── */
 .footer-wrap{border-top:1px solid var(--border);padding:60px;max-width:1320px;margin:0 auto;}
@@ -322,7 +328,7 @@ section:not(#hero)::before{content:'';position:absolute;top:0;left:0;right:0;hei
     <li><a href="#depoimentos">Resultados</a></li>
     <li><a href="#faq">FAQ</a></li>
   </ul>
-  <a href="#contact" class="nav-cta">Falar comigo →</a>
+  <a href="https://lp.marceloaugustosites.com.br/?utm_source=site&utm_medium=cta&utm_content=menu#aplicacao" class="nav-cta">Agendar conversa →</a>
   <button class="nav-hamburger" id="hamburger" aria-label="Menu">
     <span></span><span></span><span></span>
   </button>
@@ -334,7 +340,7 @@ section:not(#hero)::before{content:'';position:absolute;top:0;left:0;right:0;hei
   <a href="#servicos">Serviços</a>
   <a href="#depoimentos">Resultados</a>
   <a href="#faq">FAQ</a>
-  <a href="#contact" class="nav-cta">Falar comigo →</a>
+  <a href="https://lp.marceloaugustosites.com.br/?utm_source=site&utm_medium=cta&utm_content=menu#aplicacao" class="nav-cta">Agendar conversa →</a>
 </div>
 
 <!-- ── HERO ── -->
@@ -364,7 +370,7 @@ section:not(#hero)::before{content:'';position:absolute;top:0;left:0;right:0;hei
     <h1>SEU SITE DEVERIA<br>ESTAR TRABALHANDO<br><span class="cy">POR VOCÊ 24H.</span></h1>
     <p class="body-p">A maioria dos negócios em Dourados e no MS não tem site — tem uma página bonita que não aparece no Google, não convence ninguém e não vende nada. Eu faço diferente: sites do zero, feitos para o seu público, seu produto e sua meta.</p>
     <div class="hero-actions">
-      <a href="#contact" class="btn-dark">Quero meu site agora →</a>
+      <a href="https://lp.marceloaugustosites.com.br/?utm_source=site&utm_medium=cta&utm_content=hero#aplicacao" class="btn-dark">Agendar uma conversa grátis →</a>
       <a href="#portfolio" class="btn-ghost">Ver projetos realizados ↓</a>
     </div>
   </div>
@@ -480,7 +486,7 @@ section:not(#hero)::before{content:'';position:absolute;top:0;left:0;right:0;hei
     </div>
   </div>
   <div style="margin-top:40px;">
-    <a href="#contact" class="btn-dark">Quero um site assim →</a>
+    <a href="https://lp.marceloaugustosites.com.br/?utm_source=site&utm_medium=cta&utm_content=portfolio#aplicacao" class="btn-dark">Agendar uma conversa →</a>
   </div>
 </section>
 
@@ -553,7 +559,7 @@ section:not(#hero)::before{content:'';position:absolute;top:0;left:0;right:0;hei
         <div class="check-item"><div class="check-circle">✓</div><span>Transforma visitante em cliente mesmo enquanto você dorme</span></div>
       </div>
       <div style="margin-top:32px;">
-        <a href="#contact" class="btn-dark">Quero meu site agora →</a>
+        <a href="https://lp.marceloaugustosites.com.br/?utm_source=site&utm_medium=cta&utm_content=beneficios#aplicacao" class="btn-dark">Agendar uma conversa grátis →</a>
       </div>
     </div>
     <div class="stat-cards">
@@ -662,39 +668,24 @@ section:not(#hero)::before{content:'';position:absolute;top:0;left:0;right:0;hei
     <div>
       <div class="pill">Vamos começar?</div>
       <h2 class="hl" style="font-size:72px;">CONTA PRA MIM O<br>SEU PROJETO. <span class="cy">EU<br>CUIDO DO RESTO.</span></h2>
-      <p class="body-p">Respondo em até 24 horas. Sem enrolação, sem proposta genérica — apenas uma conversa honesta sobre o que faz sentido para o seu negócio.</p>
-      <!-- SUBSTITUA o número pelo seu: 55 + DDD + número -->
-      <a href="https://wa.me/5567999524900" class="wa-btn" id="waBtn" target="_blank" rel="noopener">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"></path><path d="M12 0C5.374 0 0 5.373 0 12c0 2.117.554 4.107 1.523 5.832L.057 23.999l6.306-1.654A11.954 11.954 0 0012 24c6.626 0 12-5.374 12-12S18.626 0 12 0zm0 21.818a9.817 9.817 0 01-5.002-1.369l-.359-.214-3.722.976.992-3.623-.234-.373A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"></path></svg>
-        Falar pelo WhatsApp
-      </a>
+      <p class="body-p">Você escolhe o melhor horário na minha agenda. Sem enrolação, sem proposta genérica — apenas uma conversa honesta sobre o que faz sentido para o seu negócio.</p>
     </div>
     <div class="form-box">
-      <form id="contactForm" novalidate>
-        <div class="form-row">
-          <input class="fi" id="fNome" type="text" placeholder="Nome" required>
-          <input class="fi" id="fWhats" type="tel" placeholder="WhatsApp">
-        </div>
-        <div class="form-row">
-          <select class="fs" id="fServico">
-            <option value="" disabled selected>Selecione o serviço</option>
-            <option>Criação de Site</option>
-            <option>Landing Page</option>
-            <option>SEO &amp; GEO</option>
-            <option>Redesign</option>
-            <option>CRM para Empresa</option>
-          </select>
-          <select class="fs" id="fOrcamento">
-            <option value="" disabled selected>Orçamento estimado</option>
-            <option>Até R$ 2.000</option>
-            <option>R$ 2.000 – R$ 5.000</option>
-            <option>R$ 5.000 – R$ 10.000</option>
-            <option>Acima de R$ 10.000</option>
-          </select>
-        </div>
-        <textarea class="ft" id="fMsg" placeholder="Descreva em poucas palavras a sua necessidade..."></textarea>
-        <button type="submit" class="btn-send" id="btnSend">Enviar</button>
-      </form>
+      <div class="book">
+        <div class="book-tag">Conversa de 15 minutos · online · sem custo</div>
+        <ol class="book-steps">
+          <li><span>1</span>Responde 8 perguntas rápidas sobre o seu negócio.</li>
+          <li><span>2</span>Escolhe o melhor horário direto na minha agenda.</li>
+          <li><span>3</span>Na conversa, eu já chego sabendo do seu projeto.</li>
+        </ol>
+        <a href="https://lp.marceloaugustosites.com.br/?utm_source=site&utm_medium=cta&utm_content=contato#aplicacao" class="btn-send book-btn">Agendar minha conversa →</a>
+      </div>
+      <p class="wa-alt">Prefere falar direto?
+        <a href="https://wa.me/5567999524900" class="wa-link" id="waBtn" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"></path><path d="M12 0C5.374 0 0 5.373 0 12c0 2.117.554 4.107 1.523 5.832L.057 23.999l6.306-1.654A11.954 11.954 0 0012 24c6.626 0 12-5.374 12-12S18.626 0 12 0zm0 21.818a9.817 9.817 0 01-5.002-1.369l-.359-.214-3.722.976.992-3.623-.234-.373A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"></path></svg>
+          Chamar no WhatsApp
+        </a>
+      </p>
     </div>
   </div>
 </div>
@@ -818,44 +809,6 @@ section:not(#hero)::before{content:'';position:absolute;top:0;left:0;right:0;hei
   document.querySelectorAll('.diff-card').forEach(card => {
     card.addEventListener('click', () => selectDiff(Number(card.dataset.idx)));
   });
-
-  // ── FORMULÁRIO: envio via WhatsApp ──
-  document.getElementById('contactForm').addEventListener('submit', e => {
-    e.preventDefault();
-    const nome     = document.getElementById('fNome').value.trim();
-    const whats    = document.getElementById('fWhats').value.trim();
-    const servico  = document.getElementById('fServico').value;
-    const orcamento= document.getElementById('fOrcamento').value;
-    const msg      = document.getElementById('fMsg').value.trim();
-
-    if (!nome) { document.getElementById('fNome').focus(); return; }
-
-    const texto = [
-      `Olá, Marcelo! 👋`,
-      ``,
-      `*Nome:* ${nome}`,
-      whats    ? `*WhatsApp:* ${whats}` : '',
-      servico  ? `*Serviço:* ${servico}` : '',
-      orcamento? `*Orçamento:* ${orcamento}` : '',
-      msg      ? `*Mensagem:* ${msg}` : ''
-    ].filter(Boolean).join('\n');
-
-    window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(texto)}`, '_blank');
-
-    const btn = document.getElementById('btnSend');
-    btn.textContent = 'Enviado! Até 24h ✓';
-    btn.style.background = 'rgba(74,222,128,.2)';
-    btn.style.borderColor = 'rgba(74,222,128,.4)';
-    setTimeout(() => {
-      btn.textContent = 'Enviar';
-      btn.style.background = '';
-      btn.style.borderColor = '';
-      document.getElementById('contactForm').reset();
-    }, 4000);
-  });
-
-  // Botão WhatsApp direto — atualiza href dinamicamente
-  document.getElementById('waBtn').href = `https://wa.me/${WA_NUMBER}`;
 
   // ── PORTFOLIO: primeiro frame sempre visível, toca no hover/clique ──
   (function () {
