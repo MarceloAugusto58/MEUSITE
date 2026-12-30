@@ -1,8 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://marceloaugustosites.com.br/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://marceloaugustosites.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marceloaugustosites.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marceloaugustosites.com.br/"/>
+  </url>
+  <url>
+    <loc>https://marceloaugustosites.com.br/en/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://marceloaugustosites.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marceloaugustosites.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marceloaugustosites.com.br/"/>
+  </url>
+  <url>
+    <loc>https://marceloaugustosites.com.br/hdcpy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://marceloaugustosites.com.br/hdcpy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marceloaugustosites.com.br/hdcpy/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marceloaugustosites.com.br/hdcpy/"/>
+  </url>
+  <url>
+    <loc>https://marceloaugustosites.com.br/hdcpy/en/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://marceloaugustosites.com.br/hdcpy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marceloaugustosites.com.br/hdcpy/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marceloaugustosites.com.br/hdcpy/"/>
   </url>
 </urlset>
